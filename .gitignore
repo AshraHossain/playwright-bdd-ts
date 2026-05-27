@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+playwright-report/
+test-results/
+allure-results/
+dist/
+coverage/
+.env
+reports/
+Notes.md

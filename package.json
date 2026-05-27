@@ -1,0 +1,26 @@
+{
+  "name": "playwright-bdd-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + Cucumber BDD framework in TypeScript with POM and CI",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint . --ext .ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "cucumber-js --config cucumber.js",
+    "test:parallel": "cucumber-js --config cucumber.js --parallel 4",
+    "test:headed": "cucumber-js --config cucumber.js --world-parameters '{\"headless\":false}'",
+    "test:smoke": "cucumber-js --config cucumber.js --tags '@smoke'",
+    "test:regression": "cucumber-js --config cucumber.js --tags '@regression'",
+    "report:html": "node scripts/generate-cucumber-html.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.2.0",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^22.15.21",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.27.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
