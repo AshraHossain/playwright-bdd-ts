@@ -4,6 +4,11 @@ Priority task list. See `PLANNING.md` for architecture context.
 
 ## High priority
 
+- [ ] **Fix `npm run lint`** — ESLint 9.39.4 is installed but there is no
+  `eslint.config.js` (flat config, required since ESLint v9); `npm run
+  lint` currently fails immediately with "ESLint couldn't find an
+  eslint.config.(js|mjs|cjs) file." `npm run build`/`typecheck` are
+  unaffected and pass cleanly.
 - [ ] **Expand feature coverage** — only one feature file
   (`features/search.feature`, a single `@smoke @regression` scenario)
   exists today. Add more page objects and scenarios to exercise the
